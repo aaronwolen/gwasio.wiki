@@ -1,0 +1,3 @@
+# `gwasio`
+
+- Compressed files
