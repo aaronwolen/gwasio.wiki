@@ -1,3 +1,3 @@
 # `gwasio`
 
-- Compressed files
+- [[Compressed files]]
